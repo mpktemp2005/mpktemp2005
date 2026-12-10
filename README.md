@@ -15,39 +15,46 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-📚 Resources
+# 🐙 GitHub Deeper: Resources
 
-🧭 The big picture
+> Goal: manage GitHub entirely from the CLI (`git` + `gh`) inside Codespaces.
+> Freshness last checked: 2026-12-10
 
-📖 GitHub Docs: About GitHub and Git 🆓 🕰️
-📖 GitHub Docs: GitHub flow 🆓 🕰️
-📖 GitHub Docs: Customizing your repository (the .github/ files) 🆓
+**Legend:** 📖 docs/reference · 📘 book · 🎮 interactive · 📄 article · 🎓 course · 🔎 quick lookup · ⭐ top pick · 🆓 free · 💲 paid · 🔄 frequently updated · 🕰️ time-agnostic
 
-🔧 Layer 1: deeper Git
+---
 
-📘⭐ Pro Git: ch. 3 (Branching), ch. 5 (Distributed Git), ch. 10 (Git Internals) 🆓 🕰️
-🎮 Learn Git Branching (do the "Remote" tab too) 🆓
-📄 Julia Evans: Git posts (mental models, confusing terms) 🆓
-🎓 Missing Semester 2026: Version Control 🆓 🔄
+## 🧭 The big picture
 
-🖥️ The gh CLI
+- 📖 [GitHub Docs: About GitHub and Git](https://docs.github.com/en/get-started/start-your-journey/about-github-and-git) 🆓 🕰️
+- 📖 [GitHub Docs: GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow) 🆓 🕰️
+- 📖 [GitHub Docs: Customizing your repository (the `.github/` files)](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository) 🆓
 
-📖⭐ GitHub CLI manual (every command) 🆓 🔄
-📖 gh full reference page 🆓
-📖 GitHub Docs: GitHub CLI quickstart 🆓
-📖 GitHub Docs: GitHub CLI reference 🆓
-🔎 Linuxize: GitHub CLI cheatsheet 🆓
-🔎 Offline: man gh, gh <cmd> --help, tldr gh, and man.archlinux.org: gh(1) 🆓
+## 🔧 Layer 1: Deeper Git
 
-⚙️ Actions, API and scripting
+- 📘⭐ [*Pro Git*: ch. 3 (Branching), ch. 5 (Distributed Git), ch. 10 (Git Internals)](https://git-scm.com/book/en/v2) 🆓 🕰️
+- 🎮 [Learn Git Branching (do the "Remote" tab too)](https://learngitbranching.js.org/) 🆓
+- 📄 [Julia Evans: Git posts (mental models, confusing terms)](https://jvns.ca/categories/git/) 🆓
+- 🎓 [Missing Semester 2026: Version Control](https://missing.csail.mit.edu/2026/) 🆓 🔄
 
-📖 GitHub Actions: workflow syntax 🆓 🔄
-📖 GitHub REST API docs 🆓
-📖 GitHub GraphQL API docs 🆓
-📖 gh help formatting (--json, --jq, --template) 🆓
-📖 jq manual 🆓 🕰️
+## 🖥️ The `gh` CLI
 
-☁️ Codespaces specifics
+- 📖⭐ [GitHub CLI manual (every command)](https://cli.github.com/manual/gh) 🆓 🔄
+- 📖 [`gh` full reference page](https://cli.github.com/manual/gh_help_reference) 🆓
+- 📖 [GitHub Docs: GitHub CLI quickstart](https://docs.github.com/en/github-cli/github-cli/quickstart) 🆓
+- 📖 [GitHub Docs: GitHub CLI reference](https://docs.github.com/en/github-cli/github-cli/github-cli-reference) 🆓
+- 🔎 [Linuxize: GitHub CLI cheatsheet](https://linuxize.com/cheatsheet/github-cli/) 🆓
+- 🔎 Offline: `man gh`, `gh <cmd> --help`, `tldr gh`, and [man.archlinux.org: gh(1)](https://man.archlinux.org/man/gh.1.en) 🆓
 
-📖 GitHub Docs: Security in GitHub Codespaces (token scope) 🆓
-📖 GitHub Docs: Managing repository access for your codespaces 🆓
+## ⚙️ Actions, API and scripting
+
+- 📖 [GitHub Actions: workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax) 🆓 🔄
+- 📖 [GitHub REST API docs](https://docs.github.com/en/rest) 🆓
+- 📖 [GitHub GraphQL API docs](https://docs.github.com/en/graphql) 🆓
+- 📖 [`gh help formatting` (`--json`, `--jq`, `--template`)](https://cli.github.com/manual/gh_help_formatting) 🆓
+- 📖 [jq manual](https://jqlang.org/manual/) 🆓 🕰️
+
+## ☁️ Codespaces specifics
+
+- 📖 [GitHub Docs: Security in GitHub Codespaces (token scope)](https://docs.github.com/en/codespaces/reference/security-in-github-codespaces) 🆓
+- 📖 [GitHub Docs: Managing repository access for your codespaces](https://docs.github.com/en/codespaces/managing-your-codespaces/managing-repository-access-for-your-codespaces) 🆓
